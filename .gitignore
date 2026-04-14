@@ -30,3 +30,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Flask session storage
+flask_session/
